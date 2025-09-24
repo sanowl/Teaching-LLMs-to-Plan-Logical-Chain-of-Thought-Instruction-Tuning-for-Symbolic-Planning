@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.ckpt
+*.pt
+*.bin
+*.tmp
+*.cache
+data/
+outputs/
+checkpoints/
+wandb/
